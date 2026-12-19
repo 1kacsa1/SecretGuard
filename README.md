@@ -11,26 +11,14 @@ Built with a practical security-first workflow in mind—especially useful for s
 - [Features](#features)
 - [How It Works](#how-it-works)
 - [Project Structure](#project-structure)
-- [Requirements](#requirements)
-- [Installation & Building](#installation--building)
-  - [Visual Studio](#visual-studio)
-  - [.NET CLI](#net-cli)
-- [Usage](#usage)
-  - [Command Prompt (CMD)](#command-prompt-cmd)
-  - [PowerShell](#powershell)
-  - [Example Outputs](#example-outputs)
-- [Detection Rules & Exclusions](#detection-rules--exclusions)
-  - [Supported Patterns](#supported-patterns)
-  - [Ignored Directories](#ignored-directories)
-  - [Ignored File Extensions](#ignored-file-extensions)
-- [Troubleshooting](#troubleshooting)
-- [Roadmap](#roadmap)
-- [Feedback & Bug Reports](#feedback--bug-reports)
-- [Security & Scope Notice](#security--scope-notice)
-- [License](#license)
 
 ---
 
+## Bug-Report / Contact
+
+- ** If you have any questions or you found a bug you can text me on discord my name is: **1kacsa1**
+
+---
 ## Features
 
 - **Recursive directory scanning:** Traverses a target folder and its subdirectories using a stack-based file enumerator.
